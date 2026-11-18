@@ -2,33 +2,28 @@ type: model
 authority-id: canonical
 series: 16
 brand-id: canonical
-model: ubuntu-classic-2610-amd64-dangerous
+model: ubuntu-classic-2704-amd64-dangerous
 architecture: amd64
-base: core24
+base: core26
 classic: true
 distribution: ubuntu
 grade: dangerous
 snaps:
   -
-    default-channel: classic-26.10/edge
+    default-channel: classic-27.04/edge
     id: UqFziVZDHLSyO3TqSWgNBoAdHbLI4dAH
     name: pc
     type: gadget
   -
     components:
-      nvidia-590-uda-ko:
+      nvidia-615-uda-open-ko:
         presence: optional
-      nvidia-590-uda-user:
+      nvidia-615-uda-user:
         presence: optional
-    default-channel: 26.10/edge
+    default-channel: 27.04/beta
     id: pYVQrBcKmBa0mZ4CCN7ExT6jH8rY1hza
     name: pc-kernel
     type: kernel
-  -
-    default-channel: latest/edge
-    id: dwTAh7MZZ01zyriOZErqd1JynQLiOGvM
-    name: core24
-    type: base
   -
     default-channel: latest/edge
     id: cUqM61hRuZAJYmIS898Ux66VY61gBbZf
@@ -46,8 +41,8 @@ snaps:
     type: base
   -
     default-channel: latest/edge
-    id: HyhSEBPv3vHsW6uOHkQR384NgI7S6zpj
-    name: mesa-2404
+    id: PbCvWDDwzZOUyXkMjEqt1e09TQHsJJOH
+    name: mesa-2604
     type: app
   -
     default-channel: 1/edge
@@ -81,24 +76,29 @@ snaps:
     type: app
   -
     default-channel: latest/edge
-    id: ew7OxpbRTxfK7ImpIygRR85lkxvU7Pzt
-    name: gnome-46-2404
+    id: QZqEQWHOtcwEal2DiSXdMEvvHXFcXkkh
+    name: gnome-core26
     type: app
   -
     default-channel: latest/edge
     id: IrwRHakqtzhFRHJOOPxKVPU0Kk7Erhcu
     name: snapd-desktop-integration
     type: app
-timestamp: 2026-05-06T11:17:20.0Z
+  -
+    default-channel: latest/edge
+    id: 9gTfXKJi0rgBnay9fPx90keffqR2l9fX
+    name: hwctl
+    type: app
+timestamp: 2026-11-18T12:00:00.0Z
 sign-key-sha3-384: 9tydnLa6MTJ-jaQTFUXEwHl1yRx7ZS4K5cyFDhYDcPzhS7uyEkDxdUjg9g08BtNn
 
-AcLBXAQAAQoABgUCafs21QAKCRDgT5vottzAEmxhEACLAcIcV5aXEWu1qVooJatYDKJTCtlHqhQI
-+EHt0c1gSYI7c0fQzJ2bEU7deF+qzuUQsAdH3cFgvbpuIGwI6uWmOOOFlCODRzk3favzfJ8KaVzO
-joguyE/JVemPPJa8Fri2ZyMBu9BJ6ctqJUQDkb7TO1mW7O9YCw2tEn1tdt5UTfCyPm/CM6jt87QX
-Dz0r1UUMYedou+0A/T/zQU/koiSCQUloXFWDDX0w6vgnlS4MyeNB7EZEnYxlvpuRbrDN9EmIgIKD
-izp+cHpQ2erxCvKGjcSQg1I0lSmXrmlHxl6kjhdK6jwC35ZaoCgELA5kMULybhbavda+jkDF7rEs
-Z9RMSkB7LWbJbyJ6Jvu7pfmrRP1sUT03fZ78K2gId1AQbJT2isqrYAgPQ9VXVol5BaF5Ud97XZeb
-UhMsTanKecrR1k2wvciEh3gsk87Oalqlr7SjSGq5nhc9oQ1GyouXMuyWq8vCbjfAfsuZ48sfXT7O
-ZFr+svUn69nK4hiUReEQo0pdtGY7VBfKIdKkOlIXVrRvJN2YZb6m3tW6tGICg1r+7zkyELLmPahE
-P+y+VtHKfkJUD/2cW5TA1mrb/aBdJWbrxcQxd6bWMTPSJocnl7TLcVwfHOGxGjN9HbXzNbZbC885
-tdiWwNMs5OJcabo3eGcGMQQStTiALOBrghRrbzAWVw==
+AcLBXAQAAQoABgUCaw7CsgAKCRDgT5vottzAElXOEAC3LF3v7MUiuh5hf+2Zh7C/qp+oZdxRiSmM
+cAgcYwmjD3EsB/Y4FYB7ZlGo+PoC28KhttjAqvE/YrRBKscN9oFfxiH8U6NYdhSOkLr9gXLOJeHA
+yUrkrFetTLq3XQSEcU9SixO0aGE38ss/6gVsACs45cEwNufuywCLA0Im7Tt4yyrMV/1+oxF9vTN/
+Z+KZE0ruzB5u7CUMSGsMn2STPAQhEmFHSVQMRF7OCTMMpGN871DRTwkIcIMh4AX3U05OoAz8EHLK
+WEIgRNIAe9kt1BoKSCxinacTany5GtroHjEjghmPrU+fPOFl37x4wp2c+jpODnjXQDZF9wW9CP1J
+8Pm9Iqz7VgKoYHydDCfF2zQ9ZlUm1ZxxEKDsdEZYcDJDM6Mwr4hMP/xrTdxffYV55B26+svkwPpA
+4dDfdoyp0h0warv/iUucAqK/nH98U9301/fAqZx+Vqwl7eYMfxCCcUq6plIcBqhAnX4fK0tbhUc2
++ccYWVDqFI9XHD7jW0L5SmRIMC2kGMQSY8/p809NjHkpeaStBEwbCcCgMeBZYQU9X0kK3PWkG9Pl
+ssVI7lIdXiiuLEtE7Ys1r/9ZAtVpnFJ5j53qCbR4NdjWQBe2aA6i0T/oi9sawUCEn+9Zhp0EmYXh
+zRGJpkL9NP4EvwRaEinRdEnOa5JfIsCOMgoGYuZtGw==
