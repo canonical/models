@@ -1,0 +1,59 @@
+type: model
+authority-id: canonical
+series: 16
+brand-id: canonical
+model: ubuntu-server-classic-2704-amd64
+architecture: amd64
+base: core26
+classic: true
+distribution: ubuntu
+grade: signed
+snaps:
+  -
+    default-channel: classic-27.04/stable
+    id: UqFziVZDHLSyO3TqSWgNBoAdHbLI4dAH
+    name: pc
+    type: gadget
+  -
+    components:
+      nvidia-615-erd-open-ko:
+        presence: optional
+      nvidia-615-erd-user:
+        presence: optional
+    default-channel: 27.04/stable
+    id: pYVQrBcKmBa0mZ4CCN7ExT6jH8rY1hza
+    name: pc-kernel
+    type: kernel
+  -
+    default-channel: latest/stable
+    id: cUqM61hRuZAJYmIS898Ux66VY61gBbZf
+    name: core26
+    type: base
+  -
+    default-channel: latest/stable
+    id: PMrrV4ml8uWuEUDBT8dSGnKUYbevVhc4
+    name: snapd
+    type: snapd
+  -
+    default-channel: latest/stable
+    id: EISPgh06mRh1vordZY9OZ34QHdd7OrdR
+    name: bare
+    type: base
+  -
+    default-channel: latest/stable
+    id: 9gTfXKJi0rgBnay9fPx90keffqR2l9fX
+    name: hwctl
+    type: app
+timestamp: 2026-11-10T00:00:00.0Z
+sign-key-sha3-384: 9tydnLa6MTJ-jaQTFUXEwHl1yRx7ZS4K5cyFDhYDcPzhS7uyEkDxdUjg9g08BtNn
+
+AcLBXAQAAQoABgUCaw7CsgAKCRDgT5vottzAEnitD/9PBcmM2Vd58NGL7J07jCWBCgOOk+ndNPcN
+lzlCwuVjxZmPLCYaiTlogD5FNOPGm29U+EX3Yww1UkWnZJ9WHYM0h8iq5zFPfTW/CfiIQ+wCIPlM
+e4vW4lXE7iEmb6G9SmRfCLtFxatHGniQninvaPMVUpMWGT1E0aKkp5VKLD6jf4AovGZlQz6ehnmE
+0BhxnkuAdJFEZcNr+3awxMP27dYLhSEGoW1gbhBSDyojOo7N8o2mnmhT1AvbKiLk37lpIJ4cpDqn
+AgqcDRsw751pvL7ESn2W64/ZP6QkaKXu8TDlgdA9TU9KrMse8YVSfBzHP5/fIHLMacU5urVou/Kr
+w/u9tyfGZQaes6MrP6VoyhBh0RbGOX+vkmRClndqDb020RwmEU6Os8BhrDrDnHOPMjfkiR+/mtXq
+TBuOUAS96IlEG1YBk4qZh3r3fRfZQwUMYSgrVOujxsJtQDViysS0SJbOckgbZjEs2ewEk8otsOM7
+qdRMg6LLAwOo5pAjq/l00lh+2qylVGQRY+mjOAA/d8F6Oi+3ciPvDkRV71WAc/BDaXksUAJmZnJJ
+i35Ftpx7QfEbesbc4ZZeNuPyGFzrzV8VzcrxQRjPAG0aiyVcbMGNk21hNfst+nLkJo0C6VBffL7+
+6vBDaGnGeyFJ1rSZ1fe1peAUDPEVkK6Kg8d1PZhH1w==

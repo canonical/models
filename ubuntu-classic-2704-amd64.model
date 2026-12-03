@@ -2,32 +2,32 @@ type: model
 authority-id: canonical
 series: 16
 brand-id: canonical
-model: ubuntu-classic-2610-amd64
+model: ubuntu-classic-2704-amd64
 architecture: amd64
-base: core24
+base: core26
 classic: true
 distribution: ubuntu
 grade: signed
 snaps:
   -
-    default-channel: classic-26.10/stable
+    default-channel: classic-27.04/stable
     id: UqFziVZDHLSyO3TqSWgNBoAdHbLI4dAH
     name: pc
     type: gadget
   -
     components:
-      nvidia-590-uda-ko:
+      nvidia-615-uda-open-ko:
         presence: optional
-      nvidia-590-uda-user:
+      nvidia-615-uda-user:
         presence: optional
-    default-channel: 26.10/stable
+    default-channel: 27.04/stable
     id: pYVQrBcKmBa0mZ4CCN7ExT6jH8rY1hza
     name: pc-kernel
     type: kernel
   -
     default-channel: latest/stable
-    id: dwTAh7MZZ01zyriOZErqd1JynQLiOGvM
-    name: core24
+    id: cUqM61hRuZAJYmIS898Ux66VY61gBbZf
+    name: core26
     type: base
   -
     default-channel: latest/stable
@@ -40,60 +40,65 @@ snaps:
     name: bare
     type: base
   -
-    default-channel: latest/stable/ubuntu-26.10
-    id: HyhSEBPv3vHsW6uOHkQR384NgI7S6zpj
-    name: mesa-2404
+    default-channel: latest/stable/ubuntu-27.04
+    id: PbCvWDDwzZOUyXkMjEqt1e09TQHsJJOH
+    name: mesa-2604
     type: app
   -
-    default-channel: 1/stable/ubuntu-26.10
+    default-channel: 1/stable/ubuntu-27.04
     id: EI0D1KHjP8XiwMZKqSjuh6W8zvcowUVP
     name: firmware-updater
     type: app
   -
-    default-channel: 1/stable/ubuntu-26.10
+    default-channel: 1/stable/ubuntu-27.04
     id: FppXWunWzuRT2NUT9CwoBPNJNZBYOCk0
     name: desktop-security-center
     type: app
   -
-    default-channel: 1/stable/ubuntu-26.10
+    default-channel: 1/stable/ubuntu-27.04
     id: aoc5lfC8aUd2VL8VpvynUJJhGXp5K6Dj
     name: prompting-client
     type: app
   -
-    default-channel: 2/stable/ubuntu-26.10
+    default-channel: 2/stable/ubuntu-27.04
     id: gjf3IPXoRiipCu9K0kVu52f0H56fIksg
     name: snap-store
     type: app
   -
-    default-channel: latest/stable/ubuntu-26.10
+    default-channel: latest/stable/ubuntu-27.04
     id: jZLfBRzf1cYlYysIjD2bwSzNtngY0qit
     name: gtk-common-themes
     type: app
   -
-    default-channel: latest/stable/ubuntu-26.10
+    default-channel: latest/stable/ubuntu-27.04
     id: 3wdHCAVyZEmYsCMFDE9qt92UV8rC8Wdk
     name: firefox
     type: app
   -
-    default-channel: latest/stable/ubuntu-26.10
-    id: ew7OxpbRTxfK7ImpIygRR85lkxvU7Pzt
-    name: gnome-46-2404
+    default-channel: latest/stable/ubuntu-27.04
+    id: QZqEQWHOtcwEal2DiSXdMEvvHXFcXkkh
+    name: gnome-core26
     type: app
   -
-    default-channel: latest/stable/ubuntu-26.10
+    default-channel: latest/stable/ubuntu-27.04
     id: IrwRHakqtzhFRHJOOPxKVPU0Kk7Erhcu
     name: snapd-desktop-integration
     type: app
-timestamp: 2026-05-06T11:17:20.0Z
+  -
+    default-channel: latest/stable
+    id: 9gTfXKJi0rgBnay9fPx90keffqR2l9fX
+    name: hwctl
+    type: app
+timestamp: 2026-11-18T12:00:00.0Z
 sign-key-sha3-384: 9tydnLa6MTJ-jaQTFUXEwHl1yRx7ZS4K5cyFDhYDcPzhS7uyEkDxdUjg9g08BtNn
 
-AcLBXAQAAQoABgUCafs21gAKCRDgT5vottzAEhkyD/9bmGGMKRtIGYWH6w3UyYn5NAGf+s5hSVzS
-SZyV2EmsmzXom4vYHbxAWxQy0tlQY/QjkY8zkOxU5CDqdpGiCyQBE6sPEg7BNjCyXhIIZZrGdn7q
-qHdyX56YSvRGzE4KhoP2RIuug2ynBjF451zsEHxloRVsTiMbkTap1HukS4dR0TNIlil81+bZ/NmV
-Q0I2ngwXQp5NxRyBvHbIE8LGWcnChAttUTEmY9kXSEfJJKGufXut0Fc8gRzO7MF7qdilLba/k/im
-Ksp5bWRNVQbzjAqfmyEFrqo17/OJZycOI+bV1IV6wheHBEI3+c3Ek8MNbHNhnrJ3IngTM867Eiox
-zxS5a/m65fmL5MK9Vvsjjp52SRLinyE6IdbqQKs+GZDtM72K2lZ61nPHTa4v7kxLhb0msgXxTROD
-XQPLnNqcDFzmteuiquBvWUUX1Kov7uU+mGYLipZc40z2eqRFSnRaVnf76+n5K1IkShwxnuaJlO2q
-Rrit7zJvBX96P1oHDothrYknPWqnxH7gWCfa6Y2sR5ubI0iqElihMCtWBkSG/EzjM3yLZyHiRDZj
-Z1M9D9zXHv9NsMcW6OxPwC6QYmiIS8NJ6ypKek9WCVpaROcapp38V1deryFhwIv0kezRiOdnlCVM
-r5hAy0u+V7zaLtOSQAZKH1ko0IEWZG1q5zH6vS19GQ==
+AcLBXAQAAQoABgUCaw7CsgAKCRDgT5vottzAEoa4D/9nQMQ3gesewii/E2QpFfjDYoYIBHkbJOyD
+e8FeWoiVxYnA5gI5abYR4H5DWNMam5MkS/nt7qQ5Hx+SGst1UbdfiEXy8mbq9Di3SmDDSjFrp2NF
+HNXCJ2u5RjNjTkOAfnIiVu22jtRzWDFCobXe6y0xoUTdYbv7o2ds8FNFoQu2BCK+SopuagEx2kzG
+bKXk8j07L4K79co40tNTfcD9E2plFb5ZcvyC37eWwGRUhEQKdFrnC6JxR+/+W1ylidSINovNwVFa
+KBj/LOd6wj5NnitjKtkfeNYdpQPXYvDgwKTE+rbRI5S4h5PC50LaE72Sr6exlvLuhW0rLux2C3us
+PgfZGD/rIkX+y/mBdRqvV/YOdD66DCBW1MRAnGUgiRbK8dqMvOMKisIAxl1DXVlZjCm2mq6Ybq6L
+Rn0g1vwzkFcOvcHEAA0Aisu52wnlpGj4zRJI7s5Wf8UI84zkIO5Uaj6TDClwO5lmqiv0eiDZa3v3
+/z7e5e5vjgYMwmn/yheQkJ8RicgBgI4tEdE5+GCp//nD0+C3F3+NGBy+M3zu1RlZoTBqW0/zpcVD
+hvca+2jVu/JbTJWVRys7TKb3oaV0pSEoEfQliKw/kKrCclHFopekRlngjBSKcONGjiFVFGjxaoGL
+El/NhUD+dYRKz6aVl4PkWKQK2tiDPn6tlENWWW3wKw==
