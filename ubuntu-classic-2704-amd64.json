@@ -106,7 +106,7 @@
         {
             "name": "hwctl",
             "type": "app",
-            "default-channel": "latest/stable",
+            "default-channel": "latest/stable/ubuntu-27.04",
             "id": "9gTfXKJi0rgBnay9fPx90keffqR2l9fX"
         }
     ]
