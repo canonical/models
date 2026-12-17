@@ -1,0 +1,48 @@
+type: model
+authority-id: canonical
+revision: 1
+series: 16
+brand-id: canonical
+model: renesas-rz
+architecture: arm64
+base: core26
+grade: signed
+snaps:
+  -
+    default-channel: 26/stable
+    id: 8icb75cOHIxavWWXmkVR2UJePXX3HFkF
+    name: renesas-rz
+    type: gadget
+  -
+    default-channel: 26-devel/stable
+    id: TfkSeypPcvFMoNky5XzwqV6pJSKZ43Hi
+    name: renesas-kernel
+    type: kernel
+  -
+    default-channel: cloud-init/stable
+    id: cUqM61hRuZAJYmIS898Ux66VY61gBbZf
+    name: core26
+    type: base
+  -
+    default-channel: latest/stable
+    id: PMrrV4ml8uWuEUDBT8dSGnKUYbevVhc4
+    name: snapd
+    type: snapd
+  -
+    default-channel: 26/stable
+    id: ASctKBEHzVt3f1pbZLoekCvcigRjtuqw
+    name: console-conf
+    type: app
+timestamp: 2026-07-03T06:42:59+00:00
+sign-key-sha3-384: 9tydnLa6MTJ-jaQTFUXEwHl1yRx7ZS4K5cyFDhYDcPzhS7uyEkDxdUjg9g08BtNn
+
+AcLBXAQAAQoABgUCax/8HAAKCRDgT5vottzAEttKD/40H8rlJY+MPL5Qelpb5H1PffSwiARfBo2F
++gxObdttFmYR5OKDoiEuiDQTHoFl1csYtF5iKFwJ3Rzq5uTrSL+34aaqcO1Tq7xaqRQ8SAkY5NOg
+RKZ/013ZAItIzBO8WqBr6LUXZtTBpskj8JsgS12ExXR0Rcirp8FowUhM1Tjw3rPXnQNOqjuBJ8xw
+38gINQz+iqKkBU9jlJy1sTeniIX77Bu1TwavGjlaAGw6UCYc3y77Y2BG4Y0pK+dwfXdjfpSV9o1u
+LINHAjvA0/74vO99sV5CSvBWKyCfoVJC7AvRO+T57bUO2SqEvKNQtOc2bosbyhSMOYBmt2DW1uUZ
+XbuZL5dc+cmK0J82ecQFW0P9VGF9hkIXFChV/FBHZ0G/w2vpOZdoB/Qn48B1038JWkIPCjRby0ni
+sUvM/Guu9E0IXAopXE44d1GrCKDNf4xqqL9T2deG43C8LxHwUsYWEfMIoBUPHEctlsfv2IRdB7K4
+rpdjL3Jcw13BlJma5xk78Xp8ES9f2hR5JY6q+T5HL3MKG64wng+1ufEdTLVaGMQg7MtMNNxVNumU
+8RPdHQ1A1kJdhUyOb4UiQcMZUGAMGxQ7s27zTztEPGJQxBezHyLQsE0X7UD7Pzn6rj2FGBtmw1Z4
+y1/yDxAi+kMV2Jsu81dV9oLL+8VlYhnT7vOxm2Ly9Q==
