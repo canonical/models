@@ -5,7 +5,7 @@
     "brand-id": "canonical",
     "model": "ubuntu-classic-2704-amd64-dangerous",
     "architecture": "amd64",
-    "timestamp": "2026-11-18T12:00:00.0Z",
+    "timestamp": "2026-12-17T00:00:00.0Z",
     "base": "core26",
     "grade": "dangerous",
     "classic": "true",
@@ -52,61 +52,61 @@
         {
             "name": "mesa-2604",
             "type": "app",
-            "default-channel": "latest/edge",
+            "default-channel": "latest/edge/ubuntu-27.04",
             "id": "PbCvWDDwzZOUyXkMjEqt1e09TQHsJJOH"
         },
         {
             "name": "firmware-updater",
             "type": "app",
-            "default-channel": "1/edge",
+            "default-channel": "1/edge/ubuntu-27.04",
             "id": "EI0D1KHjP8XiwMZKqSjuh6W8zvcowUVP"
         },
         {
             "name": "desktop-security-center",
             "type": "app",
-            "default-channel": "1/edge",
+            "default-channel": "1/edge/ubuntu-27.04",
             "id": "FppXWunWzuRT2NUT9CwoBPNJNZBYOCk0"
         },
         {
             "name": "prompting-client",
             "type": "app",
-            "default-channel": "1/edge",
+            "default-channel": "1/edge/ubuntu-27.04",
             "id": "aoc5lfC8aUd2VL8VpvynUJJhGXp5K6Dj"
         },
         {
             "name": "snap-store",
             "type": "app",
-            "default-channel": "2/edge",
+            "default-channel": "2/edge/ubuntu-27.04",
             "id": "gjf3IPXoRiipCu9K0kVu52f0H56fIksg"
         },
         {
             "name": "gtk-common-themes",
             "type": "app",
-            "default-channel": "latest/edge",
+            "default-channel": "latest/edge/ubuntu-27.04",
             "id": "jZLfBRzf1cYlYysIjD2bwSzNtngY0qit"
         },
         {
             "name": "firefox",
             "type": "app",
-            "default-channel": "latest/edge",
+            "default-channel": "latest/edge/ubuntu-27.04",
             "id": "3wdHCAVyZEmYsCMFDE9qt92UV8rC8Wdk"
         },
         {
             "name": "gnome-core26",
             "type": "app",
-            "default-channel": "latest/edge",
+            "default-channel": "latest/edge/ubuntu-27.04",
             "id": "QZqEQWHOtcwEal2DiSXdMEvvHXFcXkkh"
         },
         {
             "name": "snapd-desktop-integration",
             "type": "app",
-            "default-channel": "latest/edge",
+            "default-channel": "latest/edge/ubuntu-27.04",
             "id": "IrwRHakqtzhFRHJOOPxKVPU0Kk7Erhcu"
         },
         {
             "name": "hwctl",
             "type": "app",
-            "default-channel": "latest/edge",
+            "default-channel": "latest/edge/ubuntu-27.04",
             "id": "9gTfXKJi0rgBnay9fPx90keffqR2l9fX"
         }
     ]
